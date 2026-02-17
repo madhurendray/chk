@@ -1,0 +1,429 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Lana Blog\n"
+"POT-Creation-Date: 2020-05-05 06:54+0200\n"
+"PO-Revision-Date: 2017-01-01 21:15+0100\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 2.0.2\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Poedit-KeywordsList: __;_e;_n:1,2;_x:1,2c;_ex:1,2c;_nx:4c,1,2;esc_attr__;"
+"esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;"
+"_n_noop:1,2;_nx_noop:3c,1,2;__ngettext_noop:1,2\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: includes/class-tgm-plugin-activation.php\n"
+"X-Poedit-SearchPathExcluded-1: css\n"
+"X-Poedit-SearchPathExcluded-2: js\n"
+
+#: 404.php:6
+msgid "Oops!"
+msgstr ""
+
+#: 404.php:9
+msgid "404 - Page Not Found."
+msgstr ""
+
+#: 404.php:12
+msgid "Whatever you were looking for was not found."
+msgstr ""
+
+#: 404.php:20 searchform.php:4
+msgid "Search"
+msgstr ""
+
+#: 404.php:23
+msgid "Maybe try to use a search?"
+msgstr ""
+
+#: 404.php:29 includes/lana-menu.php:265
+msgid "Home"
+msgstr ""
+
+#: 404.php:32
+msgid "Or click the button below to go to the Home page"
+msgstr ""
+
+#: 404.php:37
+msgid "Take Me Home"
+msgstr ""
+
+#: archive.php:27 author.php:27
+msgid "No Posts"
+msgstr ""
+
+#: archive.php:28 author.php:28
+msgid "Sorry, What you were looking for is not here."
+msgstr ""
+
+#: attachment.php:9
+msgid "Attachment"
+msgstr ""
+
+#: attachment.php:30 image.php:36 page.php:34 single.php:22
+#: template-full-width.php:41 template-lana-editor.php:32
+#: template-left-sidebar.php:41 template-right-sidebar.php:41 text.php:32
+msgid "Sorry, this page does not exist."
+msgstr ""
+
+#: comments.php:9
+msgid "This post is password protected. Enter the password to view comments."
+msgstr ""
+
+#: comments.php:19
+msgid "No Responses"
+msgstr ""
+
+#: comments.php:19
+msgid "One Response"
+msgstr ""
+
+#: comments.php:19
+msgid "% Responses"
+msgstr ""
+
+#: footer.php:30
+#, php-format
+msgid "Theme by <a href=\"%s\" target=\"_blank\">Lana Codes</a>"
+msgstr ""
+
+#: footer.php:35
+msgid "Copyright"
+msgstr ""
+
+#: footer.php:38
+msgid "Y"
+msgstr ""
+
+#: functions.php:151
+msgid "Main Sidebar"
+msgstr ""
+
+#: functions.php:152
+msgid "This is the primary in right (or left) sidebar"
+msgstr ""
+
+#: functions.php:161
+msgid "Home Top Sidebar"
+msgstr ""
+
+#: functions.php:162
+msgid "This is the sidebar in home top"
+msgstr ""
+
+#: functions.php:171
+msgid "Left Footer"
+msgstr ""
+
+#: functions.php:172 functions.php:182 functions.php:192
+msgid "footer.php"
+msgstr ""
+
+#: functions.php:181
+msgid "Middle Footer"
+msgstr ""
+
+#: functions.php:191
+msgid "Right Footer"
+msgstr ""
+
+#: header.php:23 header.php:73
+msgid "Toggle navigation"
+msgstr ""
+
+#: home.php:31 index.php:23 search.php:32
+msgid "Nothing Found"
+msgstr ""
+
+#: home.php:36
+msgid "Ready to publish your first post?"
+msgstr ""
+
+#: home.php:38
+msgid "Get started here"
+msgstr ""
+
+#: home.php:43 index.php:26
+msgid ""
+"It seems we can&rsquo;t find what you&rsquo;re looking for. Perhaps "
+"searching can help."
+msgstr ""
+
+#: image.php:10
+msgid "Image Attachment"
+msgstr ""
+
+#: includes/lana-menu.php:55
+msgid "Lana Main Menu"
+msgstr ""
+
+#: includes/lana-menu.php:286
+msgid "Add a menu"
+msgstr ""
+
+#: includes/lana-menu.php:286
+msgid "admin"
+msgstr ""
+
+#: includes/lana-tgm.php:16
+msgid "Lana Shortcodes"
+msgstr ""
+
+#: includes/lana-tgm.php:26
+msgid "Lana Breadcrumb"
+msgstr ""
+
+#: includes/lana-tgm.php:36
+msgid "Lana Widgets"
+msgstr ""
+
+#: includes/lana-theme-customizer.php:24
+#: includes/lana-theme-customizer.php:114
+msgid "Display"
+msgstr ""
+
+#: includes/lana-theme-customizer.php:38
+msgid "Display Layout"
+msgstr ""
+
+#: includes/lana-theme-customizer.php:43
+msgid "Boxed"
+msgstr ""
+
+#: includes/lana-theme-customizer.php:44
+msgid "Wide"
+msgstr ""
+
+#: includes/lana-theme-customizer.php:46
+msgid "Select the body display layout"
+msgstr ""
+
+#: includes/lana-theme-customizer.php:58
+msgid "Navbar Position"
+msgstr ""
+
+#: includes/lana-theme-customizer.php:63
+msgid "in Header"
+msgstr ""
+
+#: includes/lana-theme-customizer.php:64
+msgid "in Content"
+msgstr ""
+
+#: includes/lana-theme-customizer.php:66
+msgid "Select the navbar position"
+msgstr ""
+
+#: includes/lana-theme-customizer.php:74
+msgid "Header"
+msgstr ""
+
+#: includes/lana-theme-customizer.php:88
+msgid "Site Title Position"
+msgstr ""
+
+#: includes/lana-theme-customizer.php:94
+msgid "Left"
+msgstr ""
+
+#: includes/lana-theme-customizer.php:95
+msgid "Center"
+msgstr ""
+
+#: includes/lana-theme-customizer.php:97
+msgid "Select the Site Title (or Logo) position"
+msgstr ""
+
+#: includes/lana-theme-customizer.php:109
+msgid "Search Widget"
+msgstr ""
+
+#: includes/lana-theme-customizer.php:115
+msgid "Hidden"
+msgstr ""
+
+#: includes/lana-theme-customizer.php:117
+msgid "The search widget always hidden when Site Title Position is center"
+msgstr ""
+
+#: includes/lana-theme-customizer.php:125
+msgid "Post"
+msgstr ""
+
+#: includes/lana-theme-customizer.php:139
+msgid "Content Type"
+msgstr ""
+
+#: includes/lana-theme-customizer.php:144
+msgid "The Content"
+msgstr ""
+
+#: includes/lana-theme-customizer.php:145
+msgid "The Excerpt"
+msgstr ""
+
+#: includes/lana-theme-customizer.php:147
+msgid "Select the post content type"
+msgstr ""
+
+#: includes/lana-theme-customizer.php:155
+msgid "Footer"
+msgstr ""
+
+#: includes/lana-theme-customizer.php:168
+msgid "Footer Text"
+msgstr ""
+
+#: includes/lana-theme-customizer.php:188
+msgid "Lana Blog - Background Image"
+msgstr ""
+
+#: includes/lana-theme-customizer.php:193
+msgid "games.png"
+msgstr ""
+
+#: includes/lana-theme-customizer.php:194
+msgid "flowers.png"
+msgstr ""
+
+#: includes/lana-theme-customizer.php:195
+msgid "circles.png"
+msgstr ""
+
+#: includes/lana-theme-customizer.php:196
+msgid "swirl.png"
+msgstr ""
+
+#: includes/lana-theme-customizer.php:197
+msgid "waves.png"
+msgstr ""
+
+#: includes/lana-theme-customizer.php:199
+msgid "Select the predefined body background image"
+msgstr ""
+
+#: includes/lana-theme.php:69
+msgid "Pages:"
+msgstr ""
+
+#: includes/lana-theme.php:97
+#, php-format
+msgid "%s says:"
+msgstr ""
+
+#: includes/lana-theme.php:107
+#, php-format
+msgid "%1$s at %2$s"
+msgstr ""
+
+#: includes/lana-theme.php:119 template-parts/post/content-aside.php:30
+#: template-parts/post/content-gallery.php:67
+#: template-parts/post/content-image.php:66
+#: template-parts/post/content-link.php:29
+#: template-parts/post/content-quote.php:30
+#: template-parts/post/content-status.php:51
+#: template-parts/post/content-video.php:67
+#: template-parts/post/content.php:63
+#: template-parts/search/content-page.php:36
+#: template-parts/search/content.php:62
+msgid "Edit"
+msgstr ""
+
+#: includes/lana-theme.php:146
+msgid "Name"
+msgstr ""
+
+#: includes/lana-theme.php:148 includes/lana-theme.php:154
+#: includes/lana-theme.php:161 includes/lana-theme.php:167
+msgid "* required"
+msgstr ""
+
+#: includes/lana-theme.php:151
+msgid "Your Name"
+msgstr ""
+
+#: includes/lana-theme.php:159
+msgid "Email"
+msgstr ""
+
+#: includes/lana-theme.php:164
+msgid "email@example.com"
+msgstr ""
+
+#: includes/lana-theme.php:172
+msgid "Website"
+msgstr ""
+
+#: includes/lana-theme.php:212
+msgid "Comment"
+msgstr ""
+
+#: includes/lana-theme.php:287
+msgid "Password:"
+msgstr ""
+
+#: includes/lana-theme.php:290
+msgid "Submit"
+msgstr ""
+
+#: includes/lana-theme.php:295
+msgid ""
+"This content is password protected. To view it please enter your password."
+msgstr ""
+
+#: includes/lana-theme.php:328
+msgid "Read More"
+msgstr ""
+
+#: search.php:6
+#, php-format
+msgid "Search Results for &#8220;%s&#8221;"
+msgstr ""
+
+#: search.php:35
+msgid ""
+"Sorry, but nothing matched your search terms. Please try again with some "
+"different keywords."
+msgstr ""
+
+#: template-parts/post/content-gallery.php:23
+msgid "gallery"
+msgstr ""
+
+#: template-parts/post/content-gallery.php:48
+#: template-parts/post/content-image.php:47
+#: template-parts/post/content-video.php:47
+#: template-parts/post/content.php:38 template-parts/search/content.php:59
+msgid "No Comments"
+msgstr ""
+
+#: template-parts/post/content-gallery.php:48
+#: template-parts/post/content-image.php:47
+#: template-parts/post/content-video.php:47
+#: template-parts/post/content.php:38 template-parts/search/content.php:59
+msgid "1 Comment"
+msgstr ""
+
+#: template-parts/post/content-gallery.php:48
+#: template-parts/post/content-image.php:47
+#: template-parts/post/content-video.php:47
+#: template-parts/post/content.php:38 template-parts/search/content.php:59
+msgid "% Comments"
+msgstr ""
+
+#: template-parts/post/content-image.php:22
+msgid "image"
+msgstr ""
+
+#: template-parts/post/content-video.php:22
+msgid "video"
+msgstr ""
+
+#: text.php:10
+msgid "Text Attachment"
+msgstr ""
